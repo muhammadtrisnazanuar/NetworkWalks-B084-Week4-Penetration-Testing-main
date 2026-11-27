@@ -233,9 +233,9 @@ The PDF permissions field required conversion from its unsigned representation b
 **Opened report evidence — three PDFs**
 
 <p align="center">
-  <a href="evidence/04-document-security/decrypted-report-one.png"><img src="evidence/04-document-security/decrypted-report-one.png" alt="Opened pathology report 1" width="32%"></a>
-  <a href="evidence/04-document-security/decrypted-report-two.png"><img src="evidence/04-document-security/decrypted-report-two.png" alt="Opened pathology report 2" width="32%"></a>
-  <a href="evidence/04-document-security/decrypted-report-three.png"><img src="evidence/04-document-security/decrypted-report-three.png" alt="Opened pathology report 3" width="32%"></a>
+  <a href="evidence/04_document_security/decrypted_report_one.png"><img src="evidence/04_document_security/decrypted_report_one.png" alt="Opened pathology report 1" width="32%"></a>
+  <a href="evidence/04_document_security/decrypted_report_two.png"><img src="evidence/04_document_security/decrypted_report_two.png" alt="Opened pathology report 2" width="32%"></a>
+  <a href="evidence/04_document_security/decrypted_report_three.png"><img src="evidence/04_document_security/decrypted_report_three.png" alt="Opened pathology report 3" width="32%"></a>
 </p>
 
 <p align="center"><sub>Figure 12 — Report 1</sub> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <sub>Figure 13 — Report 2</sub> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <sub>Figure 14 — Report 3</sub></p>
