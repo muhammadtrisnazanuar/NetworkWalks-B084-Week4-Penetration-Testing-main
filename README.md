@@ -8,7 +8,7 @@
 | **Target** | `https://medirozahospital.com` |
 | **Penetration Tester** | **Muhammad Trisna Zanuar Rahmadan Nur Faisal Hadi Saputra** |
 | **Program** | Networkwalks Cybersecurity Internship — Batch B084, Week 4 |
-| **Testing Environment** | Kali Linux, Firefox |
+| **Testing Environment** | Kali Linux, Google Chrome |
 | **Overall Risk** | **Critical** |
 | **Duration** | **5 Day** |
 | **Date** | **27 November 2026** |
